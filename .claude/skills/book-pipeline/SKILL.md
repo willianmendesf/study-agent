@@ -141,7 +141,7 @@ Quando ativada:
   Erros: 12
   Faltam: 207
   Worker: 🟢 Rodando
-  Atual: Teologia Sistemática, Vol 2 - Bavinck
+  Atual: Título do livro, Vol 2 - Autor
 
 🌐 Acompanhe em: http://localhost:8765
    - Auto-refresh a cada 5 segundos
